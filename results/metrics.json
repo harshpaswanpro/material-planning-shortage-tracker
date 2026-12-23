@@ -1,0 +1,43 @@
+{
+  "parts": 76,
+  "sub_assemblies": 12,
+  "bom_lines": 116,
+  "orders": 36,
+  "order_book_cr": 1248.8,
+  "planned_po_lines": 466,
+  "scenarios": 300,
+  "history_lines": 2400,
+  "suppliers": 16,
+  "worst_supplier_otd": 61.3,
+  "best_supplier_otd": 98.4,
+  "ratings": {
+    "A": 11,
+    "B": 4,
+    "C": 1
+  },
+  "on_time_quoted": 23.6,
+  "on_time_history": 49.0,
+  "on_time_tracker": 66.4,
+  "weeks_late_quoted": 1.92,
+  "weeks_late_history": 0.94,
+  "weeks_late_tracker": 0.53,
+  "inventory_cr_quoted": 2.01,
+  "inventory_cr_history": 2.1,
+  "inventory_cr_tracker": 2.11,
+  "short_lines_quoted": 59.9,
+  "short_lines_tracker": 15.7,
+  "expedites_tracker": 38.5,
+  "on_time_p10_p90_quoted": [
+    13.9,
+    33.3
+  ],
+  "on_time_p10_p90_tracker": [
+    55.6,
+    77.8
+  ],
+  "tracker_lines_week45": 14,
+  "tracker_red": 1,
+  "mrp_part": "SEA-05",
+  "mrp_orders_using": 36,
+  "mrp_planned_receipts": 11
+}

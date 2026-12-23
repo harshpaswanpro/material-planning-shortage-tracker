@@ -1,0 +1,15 @@
+po_id,item_id,name,supplier_id,qty,need_week,expected_week,weeks_late,orders_waiting,value_at_risk_cr,priority
+PO-0006,FOR-01,Forging 01,SUP-01,1,49,52,3,1,43.0,1
+PO-0060,FOR-09,Forging 09,SUP-01,2,57,59,2,1,50.6,2
+PO-0201,VAL-10,Valve 10,SUP-06,4,53,55,2,1,43.1,3
+PO-0022,FOR-03,Forging 03,SUP-01,3,47,48,1,1,83.2,4
+PO-0108,CAS-05,Casting 05,SUP-03,2,61,62,1,1,81.4,5
+PO-0043,FOR-05,Forging 05,SUP-01,2,64,68,4,1,19.7,6
+PO-0300,ELE-06,Electronic 06,SUP-10,1,48,51,3,1,21.4,7
+PO-0073,FOR-10,Forging 10,SUP-02,1,58,59,1,1,50.5,8
+PO-0246,HYD-09,Hydraulic 09,SUP-07,4,54,55,1,1,46.0,9
+PO-0361,PIP-09,Pipe fitting 09,SUP-11,4,49,50,1,1,43.0,10
+PO-0433,SEA-09,Seal 09,SUP-13,20,49,50,1,1,43.0,10
+PO-0084,CAS-01,Casting 01,SUP-03,2,64,66,2,1,19.7,12
+PO-0112,CAS-05,Casting 05,SUP-03,4,66,67,1,1,17.1,13
+PO-0034,FOR-03,Forging 03,SUP-01,1,71,72,1,1,14.0,14

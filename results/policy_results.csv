@@ -1,0 +1,4 @@
+policy,on_time_pct,avg_weeks_late,late_weeks_when_late,short_lines,avg_inventory_cr,expedites
+Quoted + flat 1-week buffer,23.639,1.919,2.51,59.88,2.013,0.0
+Lead times from supplier history,48.972,0.939,1.839,27.657,2.096,0.0
+History + weekly shortage tracker,66.435,0.531,1.573,15.717,2.106,38.53

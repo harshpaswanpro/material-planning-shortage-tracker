@@ -1,0 +1,93 @@
+item_id,name,type,category,supplier_id,lead_time,unit_cost,on_hand,moq,safety_stock
+FG-ST,Subsea Tree,Final,Finished,,3,0.0,0,1,0
+SA-TBA01,Tree Body Assembly,Make,Sub-assembly,,2,0.0,0,1,0
+SA-TH02,Tubing Hanger,Make,Sub-assembly,,2,0.0,0,1,0
+SA-VB03,Valve Block,Make,Sub-assembly,,2,0.0,0,1,0
+SA-CM04,Choke Module,Make,Sub-assembly,,2,0.0,0,1,0
+FG-M,Manifold,Final,Finished,,3,0.0,0,1,0
+SA-HA06,Header Assembly,Make,Sub-assembly,,2,0.0,0,1,0
+SA-VS07,Valve Skid,Make,Sub-assembly,,2,0.0,0,1,0
+SA-HC08,Hub Connector,Make,Sub-assembly,,2,0.0,0,1,0
+FG-WS,Wellhead System,Final,Finished,,3,0.0,0,1,0
+SA-WH10,Wellhead Housing,Make,Sub-assembly,,2,0.0,0,1,0
+SA-CH11,Casing Hanger,Make,Sub-assembly,,2,0.0,0,1,0
+SA-SA12,Seal Assembly,Make,Sub-assembly,,2,0.0,0,1,0
+FG-CM,Control Module,Final,Finished,,3,0.0,0,1,0
+SA-HMB14,Hydraulic Manifold Block,Make,Sub-assembly,,2,0.0,0,1,0
+SA-EP15,Electronics Pack,Make,Sub-assembly,,2,0.0,0,1,0
+FOR-01,Forging 01,Buy,Forgings,SUP-01,26,748600.0,0,1,0
+FOR-02,Forging 02,Buy,Forgings,SUP-02,22,687800.0,0,1,0
+FOR-03,Forging 03,Buy,Forgings,SUP-01,25,450100.0,0,1,0
+FOR-04,Forging 04,Buy,Forgings,SUP-02,18,736800.0,0,1,0
+FOR-05,Forging 05,Buy,Forgings,SUP-01,26,710600.0,0,1,0
+FOR-06,Forging 06,Buy,Forgings,SUP-02,16,698500.0,0,1,0
+FOR-07,Forging 07,Buy,Forgings,SUP-01,17,451500.0,0,1,0
+FOR-08,Forging 08,Buy,Forgings,SUP-02,21,439200.0,0,1,0
+FOR-09,Forging 09,Buy,Forgings,SUP-01,23,522500.0,0,1,0
+FOR-10,Forging 10,Buy,Forgings,SUP-02,18,552300.0,0,1,0
+CAS-01,Casting 01,Buy,Castings,SUP-03,19,398700.0,0,1,0
+CAS-02,Casting 02,Buy,Castings,SUP-04,18,337800.0,0,1,0
+CAS-03,Casting 03,Buy,Castings,SUP-03,20,396700.0,0,1,0
+CAS-04,Casting 04,Buy,Castings,SUP-04,19,164600.0,0,1,0
+CAS-05,Casting 05,Buy,Castings,SUP-03,21,283800.0,0,1,0
+CAS-06,Casting 06,Buy,Castings,SUP-04,15,113200.0,0,1,0
+CAS-07,Casting 07,Buy,Castings,SUP-03,18,254500.0,0,1,0
+CAS-08,Casting 08,Buy,Castings,SUP-04,14,239900.0,0,1,0
+VAL-01,Valve 01,Buy,Valves,SUP-05,19,451700.0,0,1,0
+VAL-02,Valve 02,Buy,Valves,SUP-06,20,405600.0,0,1,0
+VAL-03,Valve 03,Buy,Valves,SUP-05,14,299000.0,0,1,0
+VAL-04,Valve 04,Buy,Valves,SUP-06,16,204700.0,0,1,0
+VAL-05,Valve 05,Buy,Valves,SUP-05,12,476800.0,0,1,0
+VAL-06,Valve 06,Buy,Valves,SUP-06,13,280200.0,0,1,0
+VAL-07,Valve 07,Buy,Valves,SUP-05,18,201500.0,0,1,0
+VAL-08,Valve 08,Buy,Valves,SUP-06,15,532000.0,0,1,0
+VAL-09,Valve 09,Buy,Valves,SUP-05,17,307000.0,0,1,0
+VAL-10,Valve 10,Buy,Valves,SUP-06,13,552100.0,0,1,0
+HYD-01,Hydraulic 01,Buy,Hydraulics,SUP-07,8,130100.0,4,2,2
+HYD-02,Hydraulic 02,Buy,Hydraulics,SUP-08,10,103200.0,4,2,2
+HYD-03,Hydraulic 03,Buy,Hydraulics,SUP-07,8,31900.0,4,2,2
+HYD-04,Hydraulic 04,Buy,Hydraulics,SUP-08,11,90300.0,4,2,2
+HYD-05,Hydraulic 05,Buy,Hydraulics,SUP-07,11,133300.0,4,2,2
+HYD-06,Hydraulic 06,Buy,Hydraulics,SUP-08,10,67000.0,4,2,2
+HYD-07,Hydraulic 07,Buy,Hydraulics,SUP-07,11,27700.0,4,2,2
+HYD-08,Hydraulic 08,Buy,Hydraulics,SUP-08,10,70400.0,4,2,2
+HYD-09,Hydraulic 09,Buy,Hydraulics,SUP-07,10,39500.0,4,2,2
+HYD-10,Hydraulic 10,Buy,Hydraulics,SUP-08,9,126100.0,4,2,2
+ELE-01,Electronic 01,Buy,Electronics,SUP-09,12,392600.0,1,1,0
+ELE-02,Electronic 02,Buy,Electronics,SUP-10,12,256500.0,1,1,0
+ELE-03,Electronic 03,Buy,Electronics,SUP-09,13,273300.0,1,1,0
+ELE-04,Electronic 04,Buy,Electronics,SUP-10,14,286800.0,1,1,0
+ELE-05,Electronic 05,Buy,Electronics,SUP-09,16,204100.0,1,1,0
+ELE-06,Electronic 06,Buy,Electronics,SUP-10,11,133800.0,1,1,0
+ELE-07,Electronic 07,Buy,Electronics,SUP-09,10,83800.0,1,1,0
+ELE-08,Electronic 08,Buy,Electronics,SUP-10,12,388700.0,1,1,0
+PIP-01,Pipe fitting 01,Buy,Pipe & Fittings,SUP-11,10,57000.0,8,4,4
+PIP-02,Pipe fitting 02,Buy,Pipe & Fittings,SUP-12,7,31000.0,8,4,4
+PIP-03,Pipe fitting 03,Buy,Pipe & Fittings,SUP-11,8,56400.0,8,4,4
+PIP-04,Pipe fitting 04,Buy,Pipe & Fittings,SUP-12,10,19200.0,8,4,4
+PIP-05,Pipe fitting 05,Buy,Pipe & Fittings,SUP-11,10,76100.0,8,4,4
+PIP-06,Pipe fitting 06,Buy,Pipe & Fittings,SUP-12,10,73300.0,8,4,4
+PIP-07,Pipe fitting 07,Buy,Pipe & Fittings,SUP-11,10,20200.0,8,4,4
+PIP-08,Pipe fitting 08,Buy,Pipe & Fittings,SUP-12,8,23500.0,8,4,4
+PIP-09,Pipe fitting 09,Buy,Pipe & Fittings,SUP-11,9,48700.0,8,4,4
+PIP-10,Pipe fitting 10,Buy,Pipe & Fittings,SUP-12,10,22600.0,8,4,4
+SEA-01,Seal 01,Buy,Seals,SUP-13,5,10300.0,60,20,30
+SEA-02,Seal 02,Buy,Seals,SUP-14,8,9400.0,60,20,30
+SEA-03,Seal 03,Buy,Seals,SUP-13,4,7300.0,60,20,30
+SEA-04,Seal 04,Buy,Seals,SUP-14,5,5100.0,60,20,30
+SEA-05,Seal 05,Buy,Seals,SUP-13,7,13400.0,60,20,30
+SEA-06,Seal 06,Buy,Seals,SUP-14,4,8100.0,60,20,30
+SEA-07,Seal 07,Buy,Seals,SUP-13,7,6200.0,60,20,30
+SEA-08,Seal 08,Buy,Seals,SUP-14,6,11800.0,60,20,30
+SEA-09,Seal 09,Buy,Seals,SUP-13,4,6800.0,60,20,30
+SEA-10,Seal 10,Buy,Seals,SUP-14,4,2400.0,60,20,30
+FAS-01,Fastener 01,Buy,Fasteners,SUP-15,4,2900.0,600,200,300
+FAS-02,Fastener 02,Buy,Fasteners,SUP-16,2,2000.0,600,200,300
+FAS-03,Fastener 03,Buy,Fasteners,SUP-15,4,1700.0,600,200,300
+FAS-04,Fastener 04,Buy,Fasteners,SUP-16,3,2600.0,600,200,300
+FAS-05,Fastener 05,Buy,Fasteners,SUP-15,4,1900.0,600,200,300
+FAS-06,Fastener 06,Buy,Fasteners,SUP-16,3,2100.0,600,200,300
+FAS-07,Fastener 07,Buy,Fasteners,SUP-15,4,1700.0,600,200,300
+FAS-08,Fastener 08,Buy,Fasteners,SUP-16,3,2300.0,600,200,300
+FAS-09,Fastener 09,Buy,Fasteners,SUP-15,4,600.0,600,200,300
+FAS-10,Fastener 10,Buy,Fasteners,SUP-16,4,2800.0,600,200,300
