@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title>
+<link rel="canonical" href="{{url}}"><meta name="author" content="Harsh Paswan"><meta name="description" content="{{desc}}"><meta property="og:type" content="website"><meta property="og:url" content="{{url}}"><meta property="og:title" content="{{title}}"><meta property="og:description" content="{{desc}}"><meta property="og:image" content="{{url}}preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>{{css}}</style></head><body class="{{layout}}">
+<canvas id="gl" tabindex="0" aria-label="{{alt}} All readings are in the text."></canvas><img id="flat" alt="{{alt}}" hidden>
+<div id="fade" class="intro"></div><div id="hots"></div><div id="top"><button id="sound" aria-pressed="false">Sound</button><button id="about">How it works</button></div>
+<section id="intro"><h1>{{h1}}</h1><p>{{intro}}</p><div class="row"><button class="go" id="start">{{start}}</button><button id="skip">Skip to the answer</button></div><p class="src">{{src}}</p></section>
+<section id="play" hidden><div id="dots" aria-hidden="true"></div><div id="dials"></div><div class="line"><div><h2 id="head"></h2><p id="msg" aria-live="polite"></p></div><div class="row" id="acts"></div></div></section>
+<section id="story" hidden><p id="stepno"></p><div id="num"></div><h2 id="what"></h2><p id="txt" aria-live="polite"></p><div class="row" id="sacts"></div></section>
+<div id="veil"></div>
+<dialog id="info"><h2>How it works</h2>{{how}}<p><a href="https://github.com/harshpaswanpro/{{slug}}">Code and data</a>. By Harsh Paswan. <a href="https://harshpaswanpro.github.io/">See all projects</a>.</p><button id="shut" class="go">Close</button></dialog>
+<script>{{js}}</script></body></html>
